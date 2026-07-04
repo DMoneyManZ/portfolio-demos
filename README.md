@@ -37,20 +37,35 @@ AI outreach agent.
 ## Capital Desk
 Multi-agent trading research desk with hard risk caps and go-gated autonomous
 execution; validated end to end with a live hard-capped test trade.
-*Screenshots on request (contains account data).*
+
+![Capital Desk](shots/capital-desk.png)
+*Overview with the agent roster (Approver, Deepdive, Filing, Ledger, Oracle, Pulse, Relay). Balances redacted.*
 
 ## Deck Command Project Manager
 Native PySide6 project-management app + daemon: 16 docks and an agent
-orchestra coordinating this whole portfolio. *Screenshots coming.*
+orchestra coordinating this whole portfolio.
+
+![Project Manager](shots/projectmanager.png)
+*Projects, Alerts, Console, and Output docks managing the full portfolio in one native app.*
 
 ## Security Tooling Suite
 - **ProtectionAgent** — dual-agent host malware/behavioral monitor with watchdog dashboard.
 - **SSHServ** — key-only SSH over a Tailscale mesh for hardened remote administration.
 - **IPResolveID** — Next.js device-ID/credential registration app with a reusable PBKDF2 auth framework.
 
+![IPResolveID](shots/ipresolveid.png)
+
 ## Analytics
 - **MLB Predictive Analysis** — baseball prediction + live moneyline toolkit.
 - **SportsDashBets** — sports analytics dashboard with encrypted routing.
+
+![SportsDashBets](shots/sportsdashbets-demo.png)
+
+## PYScriptApp
+Python script launcher (Gradio web + PySide6 native) with a Scan & Repair
+engine that detects and explains errors in loaded scripts.
+
+![PYScriptApp](shots/pyscriptapp.png)
 
 ## agent-workspace
 Multi-agent AI development workspace: defined team roles and a repeatable
